@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "gemini-texte": {
+      "command": "node",
+      "args": ["mcp-gemini/server.ts"],
+      "env": { "GEMINI_API_KEY": "$GEMINI_API_KEY" }
+    }
+  }
+}
